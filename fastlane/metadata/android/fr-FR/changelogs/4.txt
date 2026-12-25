@@ -1,0 +1,1 @@
+Première version F-Droid : scan DataWedge, suivi des ventes et bénéfices, compte à rebours d'envoi, suivi colis et export CSV.

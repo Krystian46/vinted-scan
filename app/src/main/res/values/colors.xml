@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F3F5F7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="primary">#0F6B4C</color>
+    <color name="primary_dark">#0A4C36</color>
+    <color name="text">#122018</color>
+    <color name="muted">#5B675F</color>
+    <color name="sent_bg">#D7F3E4</color>
+    <color name="sent_text">#0B5A38</color>
+    <color name="not_sent_bg">#FDE8C8</color>
+    <color name="not_sent_text">#8A4B08</color>
+    <color name="danger">#B42318</color>
+    <color name="stroke">#D5DDD8</color>
+    <color name="soon_bg">#FDE8C8</color>
+    <color name="soon_text">#8A4B08</color>
+    <color name="overdue_bg">#F8D0CC</color>
+    <color name="overdue_text">#8F1D14</color>
+    <color name="profit_bg">#D7F3E4</color>
+</resources>

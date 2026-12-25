@@ -1,0 +1,9 @@
+Vinted Scan is an unofficial companion app for people selling on Vinted, designed for the Zebra PS20 handheld scanner (DataWedge). Manual barcode entry also works on any Android phone.
+
+Scan an item's barcode and save its name, purchase price, sale price and Sent / Not sent status. Scan the same barcode again to see or edit the item. Not sent items show a 5-business-day shipping countdown.
+
+Scan a shipping label to open live parcel tracking (Mondial Relay, DHL, bpost, Chronopost, La Poste, DPD, GLS, UPS, InPost, Vinted Go and more) and attach the tracking number to a saved item. Checking a label never changes the Sent / Not sent status: only you do.
+
+Stats show earnings, expenses and net profit, with optional extra expenses (packaging etc.). Everything is stored only on your device, and you can export your data as CSV.
+
+This app is not affiliated with, endorsed by, or connected to Vinted.

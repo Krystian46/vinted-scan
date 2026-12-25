@@ -1,0 +1,9 @@
+Vinted Scan est une application compagnon non officielle pour les vendeurs Vinted, pensée pour le scanner Zebra PS20 (DataWedge). La saisie manuelle du code-barres fonctionne aussi sur n'importe quel téléphone Android.
+
+Scannez le code-barres d'un article et enregistrez son nom, son prix d'achat, son prix de vente et son statut Envoyé / Pas envoyé. Rescannez le même code pour retrouver ou modifier l'article. Les articles pas encore envoyés affichent un compte à rebours de 5 jours ouvrables avant la date limite d'envoi.
+
+Scannez un bordereau d'envoi pour ouvrir le suivi colis en direct (Mondial Relay, DHL, bpost, Chronopost, La Poste, DPD, GLS, UPS, InPost, Vinted Go…) et rattacher le numéro de suivi à un article. Vérifier un bordereau ne change jamais le statut Envoyé / Pas envoyé : vous seul le changez.
+
+Les statistiques montrent les gains, les dépenses et le bénéfice net, avec des dépenses supplémentaires optionnelles (emballage…). Tout est stocké uniquement sur votre appareil, avec export CSV possible.
+
+Cette application n'est ni affiliée à Vinted, ni approuvée par Vinted.

@@ -1,0 +1,1 @@
+First F-Droid release: barcode scanning with DataWedge, sale/profit tracking, shipping countdown, parcel tracking and CSV export.
