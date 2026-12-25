@@ -5,7 +5,7 @@ import android.content.Intent
 import android.os.Bundle
 
 object DataWedge {
-    const val SCAN_ACTION = "be.aneta.salescan.SCAN"
+    const val SCAN_ACTION = "be.krystian.salescan.SCAN"
     const val PROFILE_NAME = "VintedScan"
     const val EXTRA_DATA_STRING = "com.symbol.datawedge.data_string"
     const val EXTRA_DATA_STRING_LEGACY = "com.motorolasolutions.emdk.datawedge.data_string"

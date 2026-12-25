@@ -68,10 +68,10 @@ Optional intent profile:
 
 1. Open **DataWedge**.
 2. Create a profile named `VintedScan`, or use the profile the app tries to create on launch.
-3. Associate the profile with **Vinted Scan** (`be.aneta.salescan`).
+3. Associate the profile with **Vinted Scan** (`be.krystian.salescan`).
 4. Enable **Barcode input**.
 5. Enable **Intent output**.
-6. Intent action: `be.aneta.salescan.SCAN`
+6. Intent action: `be.krystian.salescan.SCAN`
 7. Intent category: `android.intent.category.DEFAULT`
 8. Intent delivery: **Broadcast intent**
 9. Keystroke output can stay enabled. Duplicate scans are ignored.
