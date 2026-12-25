@@ -1,5 +1,7 @@
 # Vinted Scan for Zebra PS20
 
+Created by Krystian Jucha.
+
 > Unofficial companion app for people selling on Vinted. Not affiliated with, endorsed by, or connected to Vinted.
 
 Android app for a Zebra PS20. Scan a barcode, then save the product name, the Vinted sale price in euros, and a **Sent** or **Not sent** status.
